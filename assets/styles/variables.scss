@@ -1,0 +1,60 @@
+// 颜色变量 - 红白主色调
+$primary-color: #c62828; // 深红色
+$secondary-color: #e53935; // 亮红色
+$success-color: #67c23a;
+$warning-color: #e6a23c;
+$danger-color: #c62828;
+$info-color: #909399;
+
+// 文字颜色
+$text-primary: #303133;
+$text-regular: #606266;
+$text-secondary: #909399;
+$text-placeholder: #c0c4cc;
+
+// 边框颜色 - 深红色边框
+$border-color-base: #c62828;
+$border-color-light: #e57373;
+$border-color-lighter: #ef9a9a;
+$border-color-extra-light: #ffcdd2;
+
+// 背景颜色 - 白色为主
+$bg-color: #ffffff;
+$bg-color-page: #ffffff;
+$bg-color-overlay: #ffffff;
+
+// 侧边栏 - 深红色主题
+$sidebar-width: 220px;
+$sidebar-collapsed-width: 64px;
+$sidebar-bg-color: #8b0000; // 深红色
+$sidebar-text-color: #ffebee;
+$sidebar-active-text-color: #ffffff;
+$sidebar-hover-bg: #a00000;
+
+// 头部 - 白色背景，深红色边框
+$header-height: 60px;
+$header-bg-color: #ffffff;
+$header-border-color: #c62828;
+
+// 标签页
+$tags-height: 34px;
+
+// 边距
+$spacing-xs: 4px;
+$spacing-sm: 8px;
+$spacing-md: 16px;
+$spacing-lg: 24px;
+$spacing-xl: 32px;
+
+// 圆角
+$border-radius-sm: 4px;
+$border-radius-md: 8px;
+$border-radius-lg: 12px;
+
+// 阴影 - 带红色调
+$box-shadow-sm: 0 2px 4px rgba(198, 40, 40, 0.1);
+$box-shadow-md: 0 4px 12px rgba(198, 40, 40, 0.15);
+$box-shadow-lg: 0 8px 24px rgba(198, 40, 40, 0.2);
+
+// 过渡
+$transition-duration: 0.3s;
